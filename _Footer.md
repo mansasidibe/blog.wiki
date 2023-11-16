@@ -8,4 +8,4 @@
 
 ---
 
-© 2023 Ronphobos. All rights reserved.
+© 2023 ronphobos. All rights reserved.
