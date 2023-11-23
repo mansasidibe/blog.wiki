@@ -28,6 +28,10 @@ FTP operates in two modes: the **active mode** and the **passive mode**.
 
 FTP has long been used in web development for uploading, downloading, and managing website files. Web developers often utilize FTP to upload HTML, CSS, JavaScript files, images, and other content to web servers.
 
+### Communication Channels
+
+FTP utilizes two separate channels for communication: the command channel and the data channel. The command channel handles all commands sent from the client to the server, such as requests for directory listing, file uploads, and downloads. Meanwhile, the data channel is responsible for transmitting the actual file data.
+
 ### File Sharing and Storage
 
 FTP is also employed for file sharing and storage purposes. It allows users to exchange files securely over a network, making it valuable for businesses and individuals needing a reliable method for transferring sensitive data.
@@ -35,6 +39,34 @@ FTP is also employed for file sharing and storage purposes. It allows users to e
 ## Security Considerations
 
 While FTP is an effective protocol for file transfer, its security is a concern. FTP transmits data in plain text, including usernames, passwords, and file contents, making it vulnerable to interception. Secure alternatives such as SFTP (SSH File Transfer Protocol) and FTPS (FTP Secure) have been developed to address these security issues.
+
+## FTP Commands
+
+FTP relies on a set of commands for performing various operations:
+
+- **USER**: Specifies the username for authentication.
+- **PASS**: Provides the password for login.
+- **PWD**: Prints the current working directory on the server.
+- **CWD**: Changes the current directory on the server.
+- **LIST**: Retrieves a list of files in a specified directory.
+- **RETR**: Downloads a file from the server.
+- **STOR**: Uploads a file to the server.
+- **DELE**: Deletes a file on the server.
+- **QUIT**: Ends the FTP session.
+
+## Advantages and Limitations
+
+### Advantages:
+
+1. **Widespread Support**: FTP is supported by a wide range of operating systems and FTP clients, making it a versatile choice for file transfer.
+2. **Ease of Use**: Its simple command structure makes it easy for users to transfer files.
+3. **File Management**: FTP allows for directory operations, file uploads, downloads, and file deletion.
+
+### Limitations:
+
+1. **Security Concerns**: Traditional FTP lacks encryption, leading to potential security risks.
+2. **Firewall Issues**: Active mode FTP can encounter issues with firewalls and NAT configurations.
+3. **No Error Checking**: FTP lacks built-in error checking mechanisms, potentially leading to incomplete file transfers.
 
 ## Conclusion
 
